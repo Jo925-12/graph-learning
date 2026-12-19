@@ -1,0 +1,6 @@
+numpy
+scipy==1.18.1
+matplotlib
+scikit-learn
+torch==2.7.1
+torch-geometric==2.8.1
